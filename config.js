@@ -1,2 +1,2 @@
 // Адреса веб-застосунку Google Apps Script.
-window.HR_TESTS = { endpoint: "https://script.google.com/macros/s/AKfycbx55Iz5m6I-aUN4Ku4coxvKMO1ELW3trmycV1Jyy6x2b-5gO2il0P2uu9ltL_bcZW3evw/exec" };
+window.HR_TESTS = { endpoint: "https://script.google.com/macros/s/AKfycbw_imoF4Zv7ui3hbGP0xpoV8LTp_UKTj6MLCP2leM-vClhYZYnLAYHJdigF7T8gjM3SXg/exec" };
